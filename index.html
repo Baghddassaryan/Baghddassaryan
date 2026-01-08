@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Gurgen Baghdasaryan, a Software Engineer specializing in .NET, Java, and Flutter.">
+    <meta name="author" content="Gurgen Baghdasaryan">
+    <title>Gurgen Baghdasaryan | Software Engineer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo">GB</div>
+            <div class="hamburger" onclick="toggleMenu()">
+                <div></div><div></div><div></div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <img src="profile-pic.jpg" alt="Gurgen Baghdasaryan" class="profile-pic">
+            <h1>Gurgen Baghdasaryan</h1>
+            <h2>Software Engineer</h2>
+            <p>.NET Ecosystem | Java Core | Flutter</p>
+            <div class="social-links">
+                <a href="https://github.com/Baghddassaryan" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.instagram.com/baghddassaryan/" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://t.me/baghddassaryan" target="_blank"><i class="fab fa-telegram"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="container">
+        <h2 class="section-title">About Me</h2>
+        <p>
+            I am a Software Engineer with a focus on high-performance computing and cross-platform development. 
+            I specialize in the <strong>Java Ecosystem</strong> (Spring Boot, Hibernate) and the <strong>.NET Ecosystem</strong> (ASP.NET Core, EF Core). 
+            My background includes designing scalable architectures, database engineering with PostgreSQL/MySQL, and mobile development using Flutter.
+        </p>
+    </section>
+
+    <section id="experience" class="container">
+        <h2 class="section-title">Experience & Education</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <h3>Freelance Software Engineer</h3>
+                <span class="date">2024 - 2025</span>
+                <p>Designed scalable ASP.NET Core applications and managed secure remote server deployments using SSH. Refactored legacy codebases to improve performance.</p>
+            </div>
+            <div class="timeline-item">
+                <h3>Armath Engineering Laboratories</h3>
+                <span class="date">2021 - 2025</span>
+                <p>Team Leader for "Autonomous Robots." Built robotics systems using Arduino, Raspberry Pi, and C.</p>
+            </div>
+            
+            <div class="timeline-item">
+                <h3>National Polytechnic University of Armenia (NPUA)</h3>
+                <span class="date">2025 - Present</span>
+                <p>Artificial Intelligence & Engineering. Focused on OOP with C++, DSA, and AI principles.</p>
+            </div>
+            <div class="timeline-item">
+                <h3>Business Development Group</h3>
+                <span class="date">Jun 2025 - Jan 2026</span>
+                <p>Java Core, Spring Framework, and Advanced Data Structures & Algorithms.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="container">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <i class="fab fa-java"></i>
+                <h3>Java Ecosystem</h3>
+                <p>Java Core, Spring Boot, Hibernate, Maven</p>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-microsoft"></i>
+                <h3>.NET Ecosystem</h3>
+                <p>C#, ASP.NET Core, EF Core, SignalR</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-mobile-alt"></i>
+                <h3>Mobile & Web</h3>
+                <p>Flutter, Dart, JavaScript, JWT</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-database"></i>
+                <h3>Database & Cloud</h3>
+                <p>PostgreSQL, Redis, Docker, GCP, Git</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <ul class="projects">
+            <li>
+                <img src="handly.jpg" alt="Handly Project" class="project-image">
+                <div class="project-info">
+                    <h3><a href="https://github.com/MrSnuffff/Handly" target="_blank">Handly</a></h3>
+                    <p>A P2P service marketplace connecting local providers with users. Designed architecture to support AI-driven matching algorithms.</p>
+                    <div class="tags">
+                        <span>Flutter</span><span>ASP.NET Core</span><span>MySQL</span>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <img src="exbook.jpg" alt="ExBook Project" class="project-image">
+                <div class="project-info">
+                    <h3><a href="https://github.com/MrSnuffff/ExBookWebAPI" target="_blank">ExBooks</a></h3>
+                    <p>Digital library platform for community book sharing. Integrated Google Books API for automated data fetching.</p>
+                    <div class="tags">
+                        <span>Flutter Web</span><span>ASP.NET Core</span>
+                    </div>
+                </div>
+            </li>
+        </ul>
+    </section>
+
+    <section id="contact" class="container">
+        <h2 class="section-title">Contact Me</h2>
+        <form id="contact-form" novalidate>
+            <div class="form-group">
+                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                <span id="name-error" class="error-message">Name is required.</span>
+            </div>
+            <div class="form-group">
+                <input type="email" id="email" name="email" placeholder="Your Email" required>
+                <span id="email-error" class="error-message">Valid email is required.</span>
+            </div>
+            <div class="form-group">
+                <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+                <span id="message-error" class="error-message">Message cannot be empty.</span>
+            </div>
+            <button type="submit">Send Message</button>
+        </form>
+        <div class="contact-direct">
+            <p><i class="fas fa-envelope"></i> <a href="mailto:baghddassaryan@gmail.com">baghddassaryan@gmail.com</a></p>
+            <p><i class="fas fa-phone"></i> <a href="tel:+37491758072">091-758072</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Gurgen Baghdasaryan. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
